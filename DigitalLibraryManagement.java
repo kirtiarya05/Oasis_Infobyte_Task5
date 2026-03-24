@@ -8,10 +8,7 @@ import java.time.temporal.ChronoUnit;
 import java.util.*;
 import java.util.List;
 
-/**
- * Task 5: Digital Library Management System
- * A feature-rich, digitized library automation tool for the Oasis Infobyte Internship.
- */
+
 public class DigitalLibraryManagement extends JFrame {
     // --- UI Constants ---
     private static final Color PRIMARY_COLOR = new Color(63, 81, 181);   // Elegant Indigo
